@@ -32,7 +32,9 @@ ex : [#67] refactor: 컴포넌트 폴더 구조 변경
 |Documentation|docs:    |문서 수정               |           |
 |Test       |test:    |테스트 코드 관련 작업        |+10월 27일 추가|
 
-## 네이밍 컨벤션
+## 코드 컨벤션
+
+### 네이밍 컨벤션
 
 backend 폴더/파일명 : kebab-case
 
@@ -58,8 +60,6 @@ enum Direction {
   Right,
 }
 ```
-
-## 코드 컨벤션
 
 ### 테스트 코드
 
