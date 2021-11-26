@@ -10,11 +10,13 @@ Description: [telbby-backend](https://github.com/telbby/telbby-backend)를 clone
 
 # 🐞 ESLint가 VScode에서 동작하지 않는다!!
 
-[telbby-backend](https://github.com/telbby/telbby-backend) repository를 clone하여 vscode에서 작업하고 저장을 하니 어떠한 변화도 일어나지 않았습니다. 세미콜론을 빼먹었음에도 말이죠,,,
+[telbby-backend](https://github.com/telbby/telbby-backend) repository를 clone하여 vscode에서 작업하고 저장을 하니 어떠한 변화도 일어나지 않았습니다. 
+
+세미콜론을 빼먹었음에도 말이죠,,,
 
 그래서 ESLint의 OUTPUT 패널을 확인하고 해당 오류를 구글링 했습니다.(오류 화면은 캡쳐하지 못했어요,,,)
 
-![Untitled](eslint%E1%84%80%E1%85%A1%20vscode%E1%84%8B%E1%85%A6%E1%84%89%E1%85%A5%20%E1%84%83%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%A1%E1%86%A8%E1%84%92%E1%85%A1%E1%84%8C%E1%85%B5%20%E1%84%8B%E1%85%A1%E1%86%AD%E1%84%8B%E1%85%A1%E1%84%8B%E1%85%AD%20f025bf1f0c34488c944931c3082bc51f/Untitled.png)
+![untitled](https://user-images.githubusercontent.com/19240202/143543311-d281b582-079c-437b-a791-9f2ea7310371.png)
 
 구글링 결과, `vscode-eslint` repository에 관련 이슈가 등록되어 있었습니다.
 
@@ -23,7 +25,9 @@ Description: [telbby-backend](https://github.com/telbby/telbby-backend)를 clone
 아래와 같은 오류가 발생하고 vscode-eslint가 현재 ESLint@8을 지원하고 있지 않은 것 같다라는 내용의 이슈였죠.
 
 ```yaml
-[Error - 5:27:34 AM] The eslint library loaded from /Users/junger/drive/dev/public/eslint8/node_modules/eslint/lib/api.js doesn't export a CLIEngine. You need at least eslint@1.0.0
+[Error - 5:27:34 AM] The eslint library loaded from 
+/Users/junger/drive/dev/public/eslint8/node_modules/eslint/lib/api.js doesn't export a CLIEngine. 
+You need at least eslint@1.0.0
 ```
 
 해당 이슈에 남긴 코멘트를 확인한 결과 10월 10일에 ESLint@8이 릴리즈되어 현재 vscode-eslint에서도 ESLint v8.0.0을 지원하기 위한 insider 버전이 pre-release로 배포되어 있었습니다. 
