@@ -20,7 +20,8 @@ Description: eslint에서 "unsafe assignment of an any value"라는 오류를 �
 
 ... 정확히는 해결이 되었다고 생각했습니다. 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2687d20c-2b39-4b25-9eb0-0c5184793756/Untitled.png)
+
+![Untitled](https://user-images.githubusercontent.com/19240202/143544042-cee88055-56f9-4318-822f-8daeb4203dcf.png)
 
 그러자 이번에는 해당 함수를 호출하여 반환한 값을 할당할 때 문제가 생겼습니다. 이번에도 **"unsafe assignment of an any value" 오류** 였습니다. 해당 부분은 정말 어떻게 해도 에러를 없앨 수 없었기 때문에 시간이 오래 걸리더라도 어떻게든 원인을 파악해보겠다고 결심했습니다. 
 
@@ -63,6 +64,8 @@ const jwtAlgorithm = jwtAlgorithms.find(jwtAlgo => jwtAlgo === algorithm) || 'no
 그리고 깨달았습니다! **@types/jsonwebtoken을 설치하고나서 vscode를 껐다키지 않았다는 것을,,,,**
 
 설마 하는 마음에 vscode를 껐다 키자마자 ESLint가 해당 패키지의 type을 인식하면서 왼쪽의 새빨간 오류 덩어리들이 모두 사라졌습니다...
+
+![Untitled](https://user-images.githubusercontent.com/19240202/143544101-7146ec0e-d8c5-450b-a6a9-d396379c0d15.png)
 
 ***하..하... 너무 허무했습니다....***
 
