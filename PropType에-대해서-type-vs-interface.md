@@ -1,6 +1,5 @@
-# PropType에 대해서 type vs interface
 
-작성자: @Yunseo Hwang 
+작성자: @hseoy (Yunseo Hwang)
 
 작성일: 2021.10.20
 
