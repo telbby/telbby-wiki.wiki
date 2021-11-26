@@ -57,15 +57,13 @@ const jwtAlgorithm = jwtAlgorithms.find(jwtAlgo => jwtAlgo === algorithm) || 'no
 
 여기서 문제의 원인을 발견하게 되었습니다. 위 코드와 아래의 코드 차이점은 Algorithm이라는 외부 타입을 사용하고 있다는 것이었으며 전체 코드에서 외부 타입(`@types/jsonwebtoke`)을 사용하고 있는 코드들만 에러가 발생하고 있다는 것을 찾아냈습니다. 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f204e873-816d-4449-9940-8a0666732af1/Untitled.png)
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f5f85272-0306-4021-af6f-f43b21321335/Untitled.png)
+![Untitled](https://user-images.githubusercontent.com/19240202/143544101-7146ec0e-d8c5-450b-a6a9-d396379c0d15.png)
 
 그리고 깨달았습니다! **@types/jsonwebtoken을 설치하고나서 vscode를 껐다키지 않았다는 것을,,,,**
 
 설마 하는 마음에 vscode를 껐다 키자마자 ESLint가 해당 패키지의 type을 인식하면서 왼쪽의 새빨간 오류 덩어리들이 모두 사라졌습니다...
 
-![Untitled](https://user-images.githubusercontent.com/19240202/143544101-7146ec0e-d8c5-450b-a6a9-d396379c0d15.png)
+
 
 ***하..하... 너무 허무했습니다....***
 
