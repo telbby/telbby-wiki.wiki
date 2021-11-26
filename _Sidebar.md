@@ -11,3 +11,6 @@
 - [Github Actions 설정 for Lint & Test](https://github.com/telbby/telbby-wiki/wiki/Github-Actions-%EC%84%A4%EC%A0%95-for-Lint-&-Test)
 - [Frontend 프로젝트 설정 참고 자료](https://github.com/telbby/telbby-wiki/wiki/Frontend-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95-%EC%B0%B8%EA%B3%A0-%EC%9E%90%EB%A3%8C)
 - [PropType에 대해서 type vs interface](https://github.com/telbby/telbby-wiki/wiki/PropType%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C-type-vs-interface)
+
+### 🐛 버그 해결 기록 문서
+- [eslint가 vscode에서 동작하지 않아요](https://github.com/telbby/telbby-wiki/wiki/eslint%EA%B0%80-vscode%EC%97%90%EC%84%9C-%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80-%EC%95%8A%EC%95%84%EC%9A%94)
