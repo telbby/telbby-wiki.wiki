@@ -1,4 +1,4 @@
-작성자: [hseoy](https://github.com/hseoy)
+작성자: [@Yunseo Hwang](https://github.com/hseoy)
 
 작성일: 2021.11.01
 
