@@ -10,3 +10,4 @@
 - [Issue & PR Templates](https://github.com/telbby/telbby-wiki/wiki/Issue-&-PR-Templates)
 - [Github Actions 설정 for Lint & Test](https://github.com/telbby/telbby-wiki/wiki/Github-Actions-%EC%84%A4%EC%A0%95-for-Lint-&-Test)
 - [Frontend 프로젝트 설정 참고 자료](https://github.com/telbby/telbby-wiki/wiki/Frontend-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95-%EC%B0%B8%EA%B3%A0-%EC%9E%90%EB%A3%8C)
+- [PropType에 대해서 type vs interface](https://github.com/telbby/telbby-wiki/wiki/PropType%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C-type-vs-interface)
