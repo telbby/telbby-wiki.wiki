@@ -15,3 +15,4 @@
 ### 🐛 버그 해결 기록 문서
 - [eslint가 vscode에서 동작하지 않아요](https://github.com/telbby/telbby-wiki/wiki/eslint%EA%B0%80-vscode%EC%97%90%EC%84%9C-%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80-%EC%95%8A%EC%95%84%EC%9A%94)
 - [mysql root password를 분실했어요](https://github.com/telbby/telbby-wiki/wiki/mysql-root-password%EB%A5%BC-%EB%B6%84%EC%8B%A4%ED%96%88%EC%96%B4%EC%9A%94)
+- [unsafe assignment of an any value라는 오류가 생겼어요](https://github.com/telbby/telbby-wiki/wiki/unsafe-assignment-of-an-any-value%EB%9D%BC%EB%8A%94-%EC%98%A4%EB%A5%98%EA%B0%80-%EC%83%9D%EA%B2%BC%EC%96%B4%EC%9A%94)
