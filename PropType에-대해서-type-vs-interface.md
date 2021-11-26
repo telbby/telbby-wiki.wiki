@@ -1,5 +1,5 @@
 
-작성자: @hseoy (Yunseo Hwang)
+작성자: [hseoy](https://github.com/hseoy)
 
 작성일: 2021.10.20
 
