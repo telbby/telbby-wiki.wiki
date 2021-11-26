@@ -1,6 +1,4 @@
-# "eslint가 vscode에서 동작하지 않아요"
-
-작성자: [hseoy](https://github.com/hseoy)
+작성자: [@Yunseo Hwang](https://github.com/hseoy)
 
 작성일: 2021.10.27
 
