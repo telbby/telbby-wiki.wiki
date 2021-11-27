@@ -1,4 +1,4 @@
-- 작성자 : Yunseo Hwang 
+- 작성자 : [@Yunseo Hwang](https://github.com/hseoy) 
 - 작성일 : 2021.10.20
 - Description: Frontend 프로젝트 설정 과정에 참고한 자료들에 대한 링크. 설정에 대해서 쭉 풀어쓰기에는 너무 많고 어려워서 링크만 남깁니다,,,, ㅠ
 ---
