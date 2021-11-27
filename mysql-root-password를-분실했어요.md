@@ -18,7 +18,7 @@ mysql 서버를 종료하고 다시 실행할 수 있는 환경이 전제가 되
 $ sudo service mysql stop
 ```
 
-1. 그런 다음 mysql을 안전모드 + 인증 생략 옵션으로 실행합니다.
+2. 그런 다음 mysql을 안전모드 + 인증 생략 옵션으로 실행합니다.
 
 ```bash
 $ sudo mkdir /var/run/mysqld
@@ -26,13 +26,13 @@ $ sudo chown mysql /var/run/mysqld
 $ sudo mysqld_safe --skip-grant-tables & 
 ```
 
-1. 인증 생략 옵션으로 mysql을 실행했기 때문에 접속시 인증하지 않아도 됩니다.
+3. 인증 생략 옵션으로 mysql을 실행했기 때문에 접속시 인증하지 않아도 됩니다.
 
 ```bash
 $ sudo mysql -u root
 ```
 
-1. 접속이 되었으면  아래의 명령을 통해 비밀 번호를 변경해줍니다.
+4. 접속이 되었으면  아래의 명령을 통해 비밀 번호를 변경해줍니다.
 
 ```sql
 UPDATE mysql.user SET authentication_string=null WHERE User='root';
@@ -42,7 +42,7 @@ flush privileges;
 exit;
 ```
 
-1. 마지막으로 변경이 되었는 지 테스트해봅니다.
+5. 마지막으로 변경이 되었는 지 테스트해봅니다.
 
 ```bash
 $ sudo killall -u mysql
@@ -53,6 +53,6 @@ $ mysql -u root -p
 
 ## 참고
 
-[How to Reset the MySQL Root Password on Ubuntu - DevAnswers.co](https://devanswers.co/how-to-reset-mysql-root-password-ubuntu/)
+- [How to Reset the MySQL Root Password on Ubuntu - DevAnswers.co](https://devanswers.co/how-to-reset-mysql-root-password-ubuntu/)
 
-[](https://freestrokes.tistory.com/43)
+- [Ubuntu MySQL root password - FREESTROKES DEVLOG](https://freestrokes.tistory.com/43)
