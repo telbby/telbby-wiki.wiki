@@ -12,6 +12,12 @@
 - [Frontend 프로젝트 설정 참고 자료](https://github.com/telbby/telbby-wiki/wiki/Frontend-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95-%EC%B0%B8%EA%B3%A0-%EC%9E%90%EB%A3%8C)
 - [PropType에 대해서 type vs interface](https://github.com/telbby/telbby-wiki/wiki/PropType%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C-type-vs-interface)
 
+### 📗 프로젝트 문서
+
+- [아이디 & 패스워드 정책](https://github.com/telbby/telbby-wiki/wiki/%EC%95%84%EC%9D%B4%EB%94%94-&-%ED%8C%A8%EC%8A%A4%EC%9B%8C%EB%93%9C-%EC%A0%95%EC%B1%85)
+- [데이터베이스 ERD](https://github.com/telbby/telbby-wiki/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-ERD)
+- [API 명세](https://github.com/telbby/telbby-wiki/wiki/API-%EB%AA%85%EC%84%B8)
+
 
 ### 👨🏻‍🏫 알고 사용합시다
 
