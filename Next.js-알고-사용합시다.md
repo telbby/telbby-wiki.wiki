@@ -1,6 +1,8 @@
 - 작성자: [@jiyong1](https://github.com/jiyong1)
 - 작성일: 2021.11.29
 - Description: 공식문서 정리
+   - ???: 엇 저희 nextjs 안쓰지 않나요?
+   - 앗 쓰는줄..
 
 ---
 
