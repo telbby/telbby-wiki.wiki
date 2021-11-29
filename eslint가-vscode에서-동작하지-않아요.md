@@ -1,8 +1,6 @@
-작성자: [@Yunseo Hwang](https://github.com/hseoy)
-
-작성일: 2021.10.27
-
-Description: [telbby-backend](https://github.com/telbby/telbby-backend)를 clone 하여 vscode에서 작업 중 자동포맷팅이 수행되지 않는 것을 발견했습니다.
+- 작성자: [@Yunseo Hwang](https://github.com/hseoy)
+- 작성일: 2021.10.27
+- Description: [telbby-backend](https://github.com/telbby/telbby-backend)를 clone 하여 vscode에서 작업 중 자동포맷팅이 수행되지 않는 것을 발견했습니다.
 
 ---
 
