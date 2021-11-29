@@ -1,3 +1,9 @@
+- 작성자: [@jiyong1](https://github.com/jiyong1)
+- 작성일: 2021.11.27
+- Description: 리코일 공식 문서를 참고해 간단히 정리해봤습니다!
+
+---
+
 # Recoil 정리
 
 > atom 만 사용하지 말고, 제공하는 기능을 알고 사용하자!
