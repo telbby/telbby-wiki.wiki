@@ -59,6 +59,11 @@ enum Direction {
 
 - 테스트 코드 description에 한글을 허용합니다.
 
+### Emotion
+
+- 스타일 분리 : 공통 스타일은 따로 빼고, 독립적인 스타일은 태그 선택자로
+- prefix : css 스타일이니까 붙이지 않는다 / suffix : -Style
+
 ## 기타 사항
 
 - Kanban Board : Github Projects
