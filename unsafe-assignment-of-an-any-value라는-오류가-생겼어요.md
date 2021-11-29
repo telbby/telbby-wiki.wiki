@@ -1,8 +1,6 @@
-작성자: [@Yunseo Hwang](https://github.com/hseoy)
-
-작성일: 2021.11.01
-
-Description: eslint에서 "unsafe assignment of an any value"라는 오류를 발견하고 해당 오류를 해결하기까지의 방법을 적어봤습니다. 
+- 작성자: [@Yunseo Hwang](https://github.com/hseoy)
+- 작성일: 2021.11.01
+- Description: eslint에서 "unsafe assignment of an any value"라는 오류를 발견하고 해당 오류를 해결하기까지의 방법을 적어봤습니다. 
 
 ---
 
