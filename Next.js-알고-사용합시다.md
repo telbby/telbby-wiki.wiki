@@ -1,8 +1,8 @@
-# Next.js 알고 사용하자
+- 작성자: [@jiyong1](https://github.com/jiyong1)
+- 작성일: 2021.11.29
+- Description: 공식문서 정리
 
-> 공식문서 정리
-
-<br>
+---
 
 ## Navigate Between Pages
 
