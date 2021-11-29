@@ -1,8 +1,6 @@
-작성자: [@Yunseo Hwang](https://github.com/hseoy)
-
-작성일: 2021.10.20
-
-Description: prop 타입을 지정할 때 기존에는 interface를 사용했는 데 어떤 [Repo](https://github.com/velopert/velofolio/blob/a1e38f240b1da246d8e5ec93475d686e5eb1936f/packages/webapp/src/components/AppLayout/AppLayout.tsx)에서 type을 사용하는 걸 보고 어떤 것을 사용하는 것이 좋을 지 찾아봤습니다.
+- 작성자: [@Yunseo Hwang](https://github.com/hseoy)
+- 작성일: 2021.10.20
+- Description: prop 타입을 지정할 때 기존에는 interface를 사용했는 데 어떤 [Repo](https://github.com/velopert/velofolio/blob/a1e38f240b1da246d8e5ec93475d686e5eb1936f/packages/webapp/src/components/AppLayout/AppLayout.tsx)에서 type을 사용하는 걸 보고 어떤 것을 사용하는 것이 좋을 지 찾아봤습니다.
 
 ---
 
