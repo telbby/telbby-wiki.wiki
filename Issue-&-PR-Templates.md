@@ -18,8 +18,6 @@ assignees: ''
 - [ ] todo2
 ```
 
-- + 변경사항 : 소요시간 삭제했습니다.
-
 ## ISSUE Template - Bug
 
 ```markdown
