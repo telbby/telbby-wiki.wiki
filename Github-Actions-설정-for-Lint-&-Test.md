@@ -1,4 +1,6 @@
-- run-lint.yml
+## Lint
+
+> run-lint.yml
 
 ```yaml
 name: Run Lint
@@ -30,7 +32,9 @@ jobs:
           yarn lint
 ```
 
-- run-test.yml
+## Test
+
+> run-test.yml
 
 ```yaml
 name: Run Test
