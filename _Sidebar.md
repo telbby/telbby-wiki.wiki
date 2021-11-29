@@ -13,7 +13,7 @@
 - [PropType에 대해서 type vs interface](https://github.com/telbby/telbby-wiki/wiki/PropType%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C-type-vs-interface)
 
 
-### 👨🏻‍🏫 알고 사용합시다 시리즈
+### 👨🏻‍🏫 알고 사용합시다
 
 - [Recoil 알고 사용합시다](https://github.com/telbby/telbby-wiki/wiki/Recoil-%EC%95%8C%EA%B3%A0-%EC%82%AC%EC%9A%A9%ED%95%98%EC%9E%90!-(%EA%B3%B5%EC%8B%9D%EB%AC%B8%EC%84%9C-%EA%B7%B9-%EC%9A%94%EC%95%BD))
 - [Next.js 알고 사용합시다](https://github.com/telbby/telbby-wiki/wiki/Next.js-%EC%95%8C%EA%B3%A0-%EC%82%AC%EC%9A%A9%ED%95%A9%EC%8B%9C%EB%8B%A4)
