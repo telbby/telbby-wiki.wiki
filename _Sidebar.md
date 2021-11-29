@@ -11,6 +11,10 @@
 - [Github Actions 설정 for Lint & Test](https://github.com/telbby/telbby-wiki/wiki/Github-Actions-%EC%84%A4%EC%A0%95-for-Lint-&-Test)
 - [Frontend 프로젝트 설정 참고 자료](https://github.com/telbby/telbby-wiki/wiki/Frontend-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95-%EC%B0%B8%EA%B3%A0-%EC%9E%90%EB%A3%8C)
 - [PropType에 대해서 type vs interface](https://github.com/telbby/telbby-wiki/wiki/PropType%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C-type-vs-interface)
+
+
+### 👨🏻‍🏫 알고 사용합시다 시리즈
+
 - [Recoil 알고 사용합시다](https://github.com/telbby/telbby-wiki/wiki/Recoil-%EC%95%8C%EA%B3%A0-%EC%82%AC%EC%9A%A9%ED%95%98%EC%9E%90!-(%EA%B3%B5%EC%8B%9D%EB%AC%B8%EC%84%9C-%EA%B7%B9-%EC%9A%94%EC%95%BD))
 - [Next.js 알고 사용합시다](https://github.com/telbby/telbby-wiki/wiki/Next.js-%EC%95%8C%EA%B3%A0-%EC%82%AC%EC%9A%A9%ED%95%A9%EC%8B%9C%EB%8B%A4)
 - [선언형 프로그래밍 알고 사용합시다](https://github.com/telbby/telbby-wiki/wiki/%EC%84%A0%EC%96%B8%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%EC%95%8C%EA%B3%A0-%EC%82%AC%EC%9A%A9%ED%95%A9%EC%8B%9C%EB%8B%A4)
