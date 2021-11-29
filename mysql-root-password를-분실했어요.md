@@ -1,8 +1,6 @@
-작성자: [@Yunseo Hwang](https://github.com/hseoy)
-
-작성일: 2021.11.01
-
-Description: 너무 오랫동안 학교 노트북 내 설치된 mysql을 사용하지 않았더니 비밀번호를 잊었습니다... 이걸 해결하는 과정을 적어봤습니다.
+- 작성자: [@Yunseo Hwang](https://github.com/hseoy)
+- 작성일: 2021.11.01
+- Description: 너무 오랫동안 학교 노트북 내 설치된 mysql을 사용하지 않았더니 비밀번호를 잊었습니다... 이걸 해결하는 과정을 적어봤습니다.
 
 ---
 
