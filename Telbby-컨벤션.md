@@ -1,16 +1,10 @@
-## 커밋 컨벤션
-
-`[#n] type: title`
-
-ex : [#67] refactor: 컴포넌트 폴더 구조 변경
-
 ## 브랜치 컨벤션
 
 `type/#n`
 
-## Type
+ex. feature/#67
 
-### Branch
+### Type
 
 |Name    |Description|
 |--------|-----------|
@@ -20,7 +14,13 @@ ex : [#67] refactor: 컴포넌트 폴더 구조 변경
 |fix     |버그, 오류 수정  |
 |refactor|코드 개선      |
 
-### Commit
+## 커밋 컨벤션
+
+`[#n] type: title`
+
+ex. [#67] refactor: 컴포넌트 폴더 구조 변경
+
+### Type
 
 |New Feature|feat:    |Description         |비고         |
 |-----------|---------|--------------------|-----------|
@@ -36,23 +36,17 @@ ex : [#67] refactor: 컴포넌트 폴더 구조 변경
 
 ### 네이밍 컨벤션
 
-backend 폴더/파일명 : kebab-case
+- frontend 폴더/파일명 : camelCase
+- backend 폴더/파일명 : kebab-case
+- 변수명 : camelCase
+- 객체리터럴 : camelCase
+- 상수 : 대문자 GNU Naming Convention (THIS_IS_CONSTANT)
+- boolean값 : isTrue
+- 생성자 함수 / 클래스 / 컴포넌트명 / enum : PascalCase
 
-frontend 폴더/파일명 : camelCase
+```js
+// enum example
 
-변수명 : camel case
-
-객체리터럴 : camelCase
-
-상수 : 대문자 GNU Naming Convention (THIS_IS_CONSTANT)
-
-boolean값 : isTrue
-
-생성자 함수 / 클래스 / 컴포넌트명 / enum : pascal case
-
-enum : 
-
-```jsx
 enum Direction {
   Up = 1,
   Down,
@@ -67,4 +61,5 @@ enum Direction {
 
 ## 기타 사항
 
-Github Issue 사용
+- Kanban Board : Github Projects
+- Task 관리 : Github Issues
