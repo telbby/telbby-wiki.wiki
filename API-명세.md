@@ -13,6 +13,8 @@
 - 🟫 : PATCH
 - ⬛ : DELETE
 
+_API 명세 목차는 화면 우측 상단의 **Pages**를 열어보면 확인할 수 있습니다.
+
 # 🟦 Auth API
 
 description: JWT 토큰 등 인증과 관련된 로직을 수행합니다.
