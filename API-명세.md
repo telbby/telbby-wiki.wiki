@@ -1,7 +1,7 @@
 - 최초 작성자: [@hseoy](https://github.com/hseoy)
 - 최초 작성일: 2021.11.02
 - 마지막 작성자: [@Seogeurim](https://github.com/Seogeurim)
-- 마지막 수정일: 2021.11.15
+- 마지막 수정일: 2021.12.06
 - Description: API들의 형식을 기술합니다.
 
 ---
@@ -151,14 +151,22 @@ description: 사용자 관련된 CRUD 를 수행합니다.
         ```
         
 
-# 🟦 Services API
+# 🟦 Projects API
 
-description: 서비스 관련된 CRUD 를 수행합니다.
+description: 프로젝트 관련된 CRUD 를 수행합니다.
 
-## 🟩 GET api/services/id/:id
+## 🟩 GET api/projects/id/:id
 
-- description : 서비스 id를 통해 서비스 정보를 가져옵니다.
+- description : 프로젝트 id를 통해 프로젝트 정보를 가져옵니다.
 - Request
+    - Request Header:
+        
+        ```tsx
+        {
+            "authorization": string; // Required
+        }
+        ```
+
     - Request Param:
         
         ```tsx
@@ -179,32 +187,28 @@ description: 서비스 관련된 CRUD 를 수행합니다.
         ```tsx
         {
             "id": number;
-        		"name": string;
-        		"clientId": string;
-        		"description": "string | null";
-        		"domain": "string | null";
-        		"image": "string | null";
-        		"question": "string | null";
+            "name": string;
+            "clientId": string;
+            "description": "string | null";
+            "domain": "string | null";
+            "image": "string | null";
+            "question": "string | null";
             "createdAt": string; // Date - ex) "2021-11-02T05:12:43.882Z"
             "updatedAt": string; // Date - ex) "2021-11-02T05:12:43.882Z"
-        		"theme": {
-        				"id": number;
-        				"name": string;
-        		}
-        		"user": {
-        				"uid": string;
-        				"userId": string;
-        				"password": string;
-        				"createdAt": string; // Date - ex) "2021-11-02T05:12:43.882Z"
-        		    "updatedAt": string; // Date - ex) "2021-11-02T05:12:43.882Z"
-        		}
+            "theme": {
+        	"id": number;
+        	"name": string;
+            }
+            "user": {
+                "uid": string;
+            }
         }
         ```
         
 
-## 🟩 GET api/services/user
+## 🟩 GET api/projects/user
 
-- description : user가 등록한 서비스 목록을 가져옵니다.
+- description : user가 등록한 프로젝트 목록을 가져옵니다.
 - Request
     - Request Header:
         
@@ -225,30 +229,23 @@ description: 서비스 관련된 CRUD 를 수행합니다.
         
         ```tsx
         {
-            "serviceList": [
-        				"id": number;
-        				"name": string;
-        				"clientId": string;
-        				"description": "string | null";
-        				"domain": "string | null";
-        				"image": "string | null";
-        				"question": "string | null";
-        		    "createdAt": string; // Date - ex) "2021-11-02T05:12:43.882Z"
-        		    "updatedAt": string; // Date - ex) "2021-11-02T05:12:43.882Z"
-        				"theme": {
-        						"id": number;
-        						"name": string;
-        				},
-        				...
-        		],
-        		"count": number;
+            "projectList": [
+                {
+                    "id": number;
+        	    "name": string;
+        	    "clientId": string;
+        	    "domain": "string | null";
+                },
+        	...
+            ],
+            "count": number;
         }
         ```
         
 
-## 🟥 POST api/services
+## 🟥 POST api/projects
 
-- description : 새로운 서비스를 생성합니다.
+- description : 새로운 프로젝트를 생성합니다.
 - Request
     - Request Header:
         
@@ -264,7 +261,7 @@ description: 서비스 관련된 CRUD 를 수행합니다.
         {
             "name": string; // Required
             "domain": string;
-        		"description": string;
+            "description": string;
         }
         ```
         
@@ -280,15 +277,15 @@ description: 서비스 관련된 CRUD 를 수행합니다.
         ```tsx
         {
             "id": number;
-            **"createdAt": string; // Date - ex) "2021-11-02T05:12:43.882Z",
+            "createdAt": string; // Date - ex) "2021-11-02T05:12:43.882Z",
             "updatedAt": string; // Date - ex) "2021-11-02T05:12:43.882Z"
         }
         ```
         
 
-## 🟫 PATCH api/services/id/:id
+## 🟫 PATCH api/projects/id/:id
 
-- description : 서비스의 항목을 수정합니다.
+- description : 프로젝트의 항목을 수정합니다.
 - Request
     - Request Header:
         
@@ -305,7 +302,7 @@ description: 서비스 관련된 CRUD 를 수행합니다.
             "domain": string;
             "question": string;	
             "themeId": number;
-        		"image": File;
+            "image": File;
         }
         ```
         
@@ -320,14 +317,16 @@ description: 서비스 관련된 CRUD 를 수행합니다.
         
         ```tsx
         {
-            "result": "service edit success"
+            "id": number;
+            "createdAt": string; // Date - ex) "2021-11-02T05:12:43.882Z",
+            "updatedAt": string; // Date - ex) "2021-11-02T05:12:43.882Z"
         }
         ```
         
 
-## ⬛ DELETE api/services/id/:id
+## ⬛ DELETE api/projects/id/:id
 
-- description : 새로운 서비스를 생성합니다.
+- description : 프로젝트를 삭제합니다.
 - Request
     - Request Header:
         
@@ -356,6 +355,6 @@ description: 서비스 관련된 CRUD 를 수행합니다.
         
         ```tsx
         {
-            "result": "service delete success";
+            // 204 No Content
         }
         ```
