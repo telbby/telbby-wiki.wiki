@@ -24,6 +24,7 @@
 - [Recoil 알고 사용합시다](https://github.com/telbby/telbby-wiki/wiki/Recoil-%EC%95%8C%EA%B3%A0-%EC%82%AC%EC%9A%A9%ED%95%98%EC%9E%90!-(%EA%B3%B5%EC%8B%9D%EB%AC%B8%EC%84%9C-%EA%B7%B9-%EC%9A%94%EC%95%BD))
 - [Next.js 알고 사용합시다](https://github.com/telbby/telbby-wiki/wiki/Next.js-%EC%95%8C%EA%B3%A0-%EC%82%AC%EC%9A%A9%ED%95%A9%EC%8B%9C%EB%8B%A4)
 - [선언형 프로그래밍 알고 사용합시다](https://github.com/telbby/telbby-wiki/wiki/%EC%84%A0%EC%96%B8%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%EC%95%8C%EA%B3%A0-%EC%82%AC%EC%9A%A9%ED%95%A9%EC%8B%9C%EB%8B%A4)
+- [Storybook 알고 사용합시다](https://github.com/telbby/telbby-wiki/wiki/Storybook-%EC%95%8C%EA%B3%A0-%EC%82%AC%EC%9A%A9%ED%95%A9%EC%8B%9C%EB%8B%A4)
 
 ### 🐛 버그 해결 기록 문서
 - [eslint가 vscode에서 동작하지 않아요](https://github.com/telbby/telbby-wiki/wiki/eslint%EA%B0%80-vscode%EC%97%90%EC%84%9C-%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80-%EC%95%8A%EC%95%84%EC%9A%94)
