@@ -49,7 +49,7 @@ description: JWT 토큰 등 인증과 관련된 로직을 수행합니다.
         ```
         
 
-## 🟩 GET api/auth/logout
+## ⬛ DELETE api/auth
 
 - description : cookie의 refresh token을 없애 로그아웃을 수행합니다.
 - Response
@@ -60,7 +60,7 @@ description: JWT 토큰 등 인증과 관련된 로직을 수행합니다.
         ```
         
 
-## 🟩 POST api/auth/refresh
+## 🟩 GET api/auth
 
 - description : refresh token을 사용해 새로운 access token을 가져옵니다.
 - Request
