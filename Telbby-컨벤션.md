@@ -43,6 +43,7 @@ ex. [#67] refactor: 컴포넌트 폴더 구조 변경
 - 상수 : 대문자 GNU Naming Convention (THIS_IS_CONSTANT)
 - boolean값 : isTrue
 - 생성자 함수 / 클래스 / 컴포넌트명 / enum : PascalCase
+- 제네릭 타입 네이밍 : `T` suffix 사용 - ex `RequestT`, `FooBarT`
 
 ```js
 // enum example
