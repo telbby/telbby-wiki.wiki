@@ -11,6 +11,7 @@
 - [Github Actions 설정 for Lint & Test](https://github.com/telbby/telbby-wiki/wiki/Github-Actions-%EC%84%A4%EC%A0%95-for-Lint-&-Test)
 - [Frontend 프로젝트 설정 참고 자료](https://github.com/telbby/telbby-wiki/wiki/Frontend-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95-%EC%B0%B8%EA%B3%A0-%EC%9E%90%EB%A3%8C)
 - [PropType에 대해서 type vs interface](https://github.com/telbby/telbby-wiki/wiki/PropType%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C-type-vs-interface)
+- [코드 리뷰로부터 시작된 제네릭 타입 네이밍 컨벤션 지정](https://github.com/telbby/telbby-wiki/wiki/%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0%EB%A1%9C%EB%B6%80%ED%84%B0-%EC%8B%9C%EC%9E%91%EB%90%9C-%EC%A0%9C%EB%84%A4%EB%A6%AD-%ED%83%80%EC%9E%85-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%A7%80%EC%A0%95)
 
 ### 📗 프로젝트 문서
 
