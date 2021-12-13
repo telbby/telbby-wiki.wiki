@@ -1,7 +1,7 @@
-- 최초 작성자: [@hseoy](https://github.com/hseoy)
+- 최초 작성자: [@Yunseo Hwang](https://github.com/hseoy)
 - 최초 작성일: 2021.11.02
-- 마지막 작성자: [@Seogeurim](https://github.com/Seogeurim)
-- 마지막 수정일: 2021.12.06
+- 마지막 작성자: [@Yunseo Hwang](https://github.com/hseoy)
+- 마지막 수정일: 2021.12.13
 - Description: API들의 형식을 기술합니다.
 
 ---
@@ -155,58 +155,7 @@ description: 사용자 관련된 CRUD 를 수행합니다.
 
 description: 프로젝트 관련된 CRUD 를 수행합니다.
 
-## 🟩 GET api/projects/id/:id
-
-- description : 프로젝트 id를 통해 프로젝트 정보를 가져옵니다.
-- Request
-    - Request Header:
-        
-        ```tsx
-        {
-            "authorization": string; // Required
-        }
-        ```
-
-    - Request Param:
-        
-        ```tsx
-        {
-            "id": number; // Required
-        }
-        ```
-        
-- Response
-    - Response Header
-        
-        ```yaml
-        Content-Type: "application/json"
-        ```
-        
-    - Response Body
-        
-        ```tsx
-        {
-            "id": number;
-            "name": string;
-            "clientId": string;
-            "description": "string | null";
-            "domain": "string | null";
-            "image": "string | null";
-            "question": "string | null";
-            "createdAt": string; // Date - ex) "2021-11-02T05:12:43.882Z"
-            "updatedAt": string; // Date - ex) "2021-11-02T05:12:43.882Z"
-            "theme": {
-        	"id": number;
-        	"name": string;
-            }
-            "user": {
-                "uid": string;
-            }
-        }
-        ```
-        
-
-## 🟩 GET api/projects/user
+## 🟩 GET api/projects
 
 - description : user가 등록한 프로젝트 목록을 가져옵니다.
 - Request
@@ -283,7 +232,58 @@ description: 프로젝트 관련된 CRUD 를 수행합니다.
         ```
         
 
-## 🟫 PATCH api/projects/id/:id
+## 🟩 GET api/projects/:id
+
+- description : 프로젝트 id를 통해 프로젝트 정보를 가져옵니다.
+- Request
+    - Request Header:
+        
+        ```tsx
+        {
+            "authorization": string; // Required
+        }
+        ```
+
+    - Request Param:
+        
+        ```tsx
+        {
+            "id": number; // Required
+        }
+        ```
+        
+- Response
+    - Response Header
+        
+        ```yaml
+        Content-Type: "application/json"
+        ```
+        
+    - Response Body
+        
+        ```tsx
+        {
+            "id": number;
+            "name": string;
+            "clientId": string;
+            "description": "string | null";
+            "domain": "string | null";
+            "image": "string | null";
+            "question": "string | null";
+            "createdAt": string; // Date - ex) "2021-11-02T05:12:43.882Z"
+            "updatedAt": string; // Date - ex) "2021-11-02T05:12:43.882Z"
+            "theme": {
+        	"id": number;
+        	"name": string;
+            }
+            "user": {
+                "uid": string;
+            }
+        }
+        ```
+        
+
+## 🟫 PATCH api/projects/:id
 
 - description : 프로젝트의 항목을 수정합니다.
 - Request
@@ -324,7 +324,7 @@ description: 프로젝트 관련된 CRUD 를 수행합니다.
         ```
         
 
-## ⬛ DELETE api/projects/id/:id
+## ⬛ DELETE api/projects/:id
 
 - description : 프로젝트를 삭제합니다.
 - Request
