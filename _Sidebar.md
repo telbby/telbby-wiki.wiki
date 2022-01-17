@@ -15,7 +15,7 @@
 
 #### 스터디 기록
 
-- [채팅 기능 구현 스터디](./chatting-study-tech)
+- [채팅 기능 구현 스터디](https://github.com/telbby/telbby-wiki/wiki/%EC%B1%84%ED%8C%85-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EC%8A%A4%ED%84%B0%EB%94%94)
 
 ### 📗 프로젝트 문서
 
